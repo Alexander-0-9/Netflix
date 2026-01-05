@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="div">
+
+        <div>
+            <p class="NETFLIX">NET <span class="nf">FLIX</span></p>
+        </div>
+
+        <div>
+            <p class="Thank">Thank you for signing up at netflix. Tell us more about your self</p>
+        </div>
+
+        <form action="post"></form>
+
+        <div class="Black">
+            <div class="div1">
+                <label for="name">Name</label><br>
+                <input type="text" name="name" id="name" placeholder="Enter your name"><br>
+                <label for="age">Age</label><br>
+                <input type="number" name="age" id="age" placeholder="Age"><br>
+                <label for="email">Email</label><br>
+                <input type="email" name="email" id="email" placeholder="Enter your email"><br>
+                <label for="ctype">Content Type</label><br>
+                <select name="ctype" id="ctype">
+                    <option value="series">Series</option>
+                    <option value="movie">Movie</option>
+                    <option value="anime">Anime</option>
+                    <option value="cartoons">Cartoons</option>
+                </select>
+            </div>
+
+            <div class="movie-type"><label for="mtype">Movie Type</label><br>
+                <input type="checkbox" name="comedy" id="comedy" value="comedy">
+                <label for="comedy">Comedy</label><br>
+                <input type="checkbox" name="action" id="action" value="action">
+                <label for="action">Action</label><br>
+                <input type="checkbox" name="romance" id="romance" value="romance">
+                <label for="romance">Romance</label><br>
+            </div>
+            <div class="gender"><label for="gender">Gender</label><br>
+                <input type="radio" name="male" id="male" value="male">
+                <label for="male">Male</label><br>
+                <input type="radio" name="female" id="female" value="female">
+                <label for="female">Female</label><br>
+                <input type="radio" name="other" id="other" value="other">
+                <label for="other">Other</label>
+            </div>
+            <div class="feedback">
+                <label for="feedback">Feedback</label><br>
+                <textarea name="feedback" id="feedback" placeholder="Any content"></textarea>
+            </div>
+            <div class="submit">
+                <input type="submit" value="Submit">
+            </div>
+        </div>
+
+        </form>
+    </div>
+</body>
+
+</html>
